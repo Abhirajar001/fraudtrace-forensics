@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FraudTrace
 
 FraudTrace is an educational, explainable financial-evidence correlation prototype.
@@ -66,3 +67,7 @@ Each row is one transfer:
 
 `source_file` is optional in uploaded files and is filled from the filename.
 Only synthetic values should be used.
+=======
+# fraudtrace-forensics
+A Python-based digital forensics tool for analyzing fraud data, correlating transactions, and supporting investigations.
+>>>>>>> 532512a7720ec2331f3fa4dd0fb6b95d8453139d
