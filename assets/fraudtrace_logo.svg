@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" role="img" aria-labelledby="title desc">
+  <title id="title">FraudTrace</title><desc id="desc">Shield with connected transaction nodes</desc>
+  <rect width="480" height="120" rx="24" fill="#0f172a"/>
+  <path d="M55 18l28 10 28-10v30c0 24-15 39-28 47C70 87 55 72 55 48z" fill="#0ea5e9" stroke="#f59e0b" stroke-width="4"/>
+  <path d="M68 51h28M68 51l12-15M96 51l-10 20" stroke="#fff" stroke-width="4" fill="none"/>
+  <circle cx="68" cy="51" r="5" fill="#fff"/><circle cx="80" cy="36" r="5" fill="#fff"/><circle cx="96" cy="51" r="5" fill="#fff"/><circle cx="86" cy="71" r="5" fill="#fff"/>
+  <text x="135" y="67" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#f8fafc">FraudTrace</text>
+  <text x="138" y="92" font-family="Arial, sans-serif" font-size="14" fill="#7dd3fc">Explainable financial evidence correlation</text>
+</svg>

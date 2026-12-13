@@ -1,0 +1,17 @@
+FraudTrace synthetic example dataset
+
+Use either:
+1. FraudTrace_example_dataset.csv, or
+2. complaint_101.csv, complaint_102.csv, and complaint_103.csv from synthetic_complaints.
+
+Do not upload the master CSV and the three complaint files together: that duplicates
+the nine transactions.
+
+Expected results:
+- 9 transactions
+- 3 complaints
+- shared accounts ACC-X, ACC-Y, and ACC-Z
+- path ACC-A -> ACC-X -> ACC-Y -> ACC-Z
+
+This is fabricated test data inspired by a documented cybercrime case. It is not
+actual victim banking data.

@@ -1,0 +1,4 @@
+transaction_id,complaint_id,timestamp,source_account,destination_account,amount,currency
+TX103-001,C103,2026-01-06T08:45:00Z,ACC-C,ACC-Y,22000,INR
+TX103-002,C103,2026-01-06T10:00:00Z,ACC-Y,ACC-Z,7000,INR
+TX103-003,C103,2026-01-07T16:30:00Z,ACC-Z,ACC-S,2000,INR

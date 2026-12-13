@@ -1,0 +1,8 @@
+pandas>=2.2,<3
+streamlit>=1.39,<2
+pytest>=8,<9
+networkx>=3.3,<4
+plotly>=5.24,<7
+folium>=0.17,<1
+streamlit-folium>=0.23,<1
+pillow>=10,<12
